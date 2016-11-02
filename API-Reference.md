@@ -214,7 +214,7 @@ var paymentsByType = payments.dimension(function(d) { return d.type; }),
     paymentVolumeByType = paymentsByType.group().reduceSum(function(d) { return d.total; }),
     topTypes = paymentVolumeByType.top(1);
 topTypes[0].key; // the top payment type (e.g., "tab")
-topTypes[0].value; // the payment volume for that type (e.g., 900)
+topTypes[0].value; // the payment volume for that type (e.g., 920)
 ```
 
 <a name="group_order" href="#wiki-group_order">#</a> group.<b>order</b>(<i>orderValue</i>)
